@@ -15,7 +15,7 @@ COPY cosign.pub /cosign.pub
 FROM ghcr.io/ublue-os/akmods:${KERNEL_FLAVOR}-${FEDORA_VERSION} AS akmods
 
 # Base Image
-FROM ghcr.io/ublue-os/base-main:${FEDORA_VERSION}
+FROM ghcr.io/ublue-os/silverblue-main:${FEDORA_VERSION}
 
 RUN rm /opt && mkdir /opt
 

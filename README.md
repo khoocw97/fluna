@@ -1,7 +1,7 @@
 # fluna
 
 A personal [bootc](https://github.com/bootc-dev/bootc) image built on Universal Blue's
-[`base-main`](https://github.com/ublue-os/base-main) (Fedora 45), with
+[`silverblue-main`](https://github.com/ublue-os/silverblue-main) (Fedora 45), with
 [Umbriel](https://github.com/noctalia-dev/umbriel) + [Noctalia](https://github.com/noctalia-dev/noctalia). 
 
 Published at: `ghcr.io/khoocw97/fluna:latest`
